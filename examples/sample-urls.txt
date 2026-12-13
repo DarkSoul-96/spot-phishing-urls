@@ -1,0 +1,5 @@
+https://www.paypal.com/signin
+https://paypal.com.secure-login.example.xyz/verify
+https://www.google.com@evil.example/login
+http://192.0.2.10/login
+https://bit.ly/3abcXYZ
