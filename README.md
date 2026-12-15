@@ -1,5 +1,7 @@
 # spot-phishing-urls — check a suspicious link without opening it
 
+[![CI](https://github.com/DarkSoul-96/spot-phishing-urls/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/spot-phishing-urls/actions/workflows/ci.yml)
+
 For anyone who gets a "verify your account" link and wants a second opinion:
 this dependency-free Python CLI scores a URL's phishing signals **offline** —
 it never visits the link, so checking it can't hurt you.
